@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Peça um horário para manutenção, reparo ou ajuda com tecnologia.">
+<title>Agendar atendimento | INFO_TEC_SOLUCAO</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Public+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<header class="site-header">
+<div class="wrap bar">
+<a class="logo" href="index.html">INFO<b>_</b>TEC<b>_</b>SOLUCAO</a>
+<button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav">☰</button>
+<nav id="nav" class="main-nav" aria-label="Principal">
+<a href="index.html">Início</a>
+<a href="apresentacao.html">Quem sou eu</a>
+<a href="servicos.html">Serviços</a>
+<a href="como-funciona.html">Como funciona</a>
+<a href="duvidas.html">Dúvidas</a>
+<a href="contato.html">Contato</a>
+<a href="agendamento.html" class="nav-cta" aria-current="page">Agendar</a>
+</nav>
+</div>
+<div class="progress" aria-hidden="true"><span class="fill"></span><b class="tag">Diagnóstico 0%</b></div>
+</header>
+<main>
+<section class="page-title"><div class="wrap"><h1>Agendar atendimento</h1><p>Escolha o serviço, a data e o período que ficam melhores para você.</p></div></section>
+<section class="section"><div class="wrap"><div class="split"><form id="form-agendamento">
+<div class="two"><label>Seu nome<input name="nome" required autocomplete="name"></label>
+<label>Telefone, WhatsApp ou e-mail<input name="contato" required autocomplete="off"></label></div>
+<div class="two"><label>Serviço<select name="servico"><option>Manutenção preventiva</option><option>Reparos e diagnóstico</option><option>Ajuda com tecnologia</option><option>Não sei qual escolher</option></select></label>
+<label>Equipamento<select name="equipamento"><option>Notebook</option><option>Computador de mesa</option><option>Outro</option></select></label></div>
+<div class="two"><label>Data preferida<input type="date" name="data" required></label>
+<label>Período<select name="periodo"><option>Manhã</option><option>Tarde</option><option>Noite</option></select></label></div>
+<label>O que está acontecendo?<textarea name="mensagem" required placeholder="Ex.: o computador está lento e trava quando abro vários programas."></textarea></label>
+<button class="btn btn-main" type="submit">Enviar pedido de agendamento</button>
+<p class="status" id="status-agenda" role="status"></p>
+<p class="hint">Ao enviar, seu aplicativo de e-mail abre com o pedido pronto. A data e o período são uma preferência: eu confirmo o horário com você.</p></form>
+<aside class="aside"><h2>Como funciona o agendamento</h2><ol><li>Você envia o pedido com a data e o período que prefere.</li><li>Eu analiso e confirmo o horário pelo contato que você informou.</li><li>No dia combinado, cuidamos do seu equipamento.</li></ol><p>Prefere falar antes? <a href="contato.html">Vá para a página de contato</a>.</p></aside></div></div></section>
+</main>
+<footer class="site-footer"><div class="wrap foot">
+<div><span class="logo">INFO<b>_</b>TEC<b>_</b>SOLUCAO</span><p>© <span id="ano">2026</span> Tecnologia sem complicação.</p></div>
+<nav aria-label="Rodapé"><a href="index.html">Início</a><a href="apresentacao.html">Quem sou eu</a><a href="servicos.html">Serviços</a><a href="como-funciona.html">Como funciona</a><a href="duvidas.html">Dúvidas</a><a href="contato.html">Contato</a><a href="agendamento.html">Agendar</a></nav>
+<a href="mailto:joaodeybson111@gmail.com">joaodeybson111@gmail.com</a>
+</div></footer>
+</body>
+</html>
